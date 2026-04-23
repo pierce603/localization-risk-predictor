@@ -1,0 +1,16 @@
+project_id,word_count,language_pair,vendor,project_type,urgency,actual_days,on_time
+P1001,5000,EN-DE,VendorA,Legal,Standard,5,1
+P1002,15000,EN-FR,VendorB,Marketing,Rush,12,0
+P1003,2000,EN-JA,VendorC,Technical,Standard,4,1
+P1004,45000,EN-ES,VendorA,E-Learning,Rush,18,0
+P1005,8000,EN-ZH,VendorB,Legal,Standard,7,1
+P1006,12000,EN-DE,VendorC,Marketing,Standard,9,1
+P1007,30000,EN-FR,VendorA,Technical,Rush,15,0
+P1008,6000,EN-JA,VendorB,E-Learning,Standard,6,1
+P1009,25000,EN-ES,VendorC,Legal,Rush,20,0
+P1010,10000,EN-ZH,VendorA,Marketing,Standard,8,1
+P1011,3500,EN-DE,VendorB,Technical,Rush,5,1
+P1012,18000,EN-FR,VendorC,E-Learning,Standard,11,1
+P1013,22000,EN-JA,VendorA,Legal,Rush,14,0
+P1014,9000,EN-ES,VendorB,Marketing,Standard,7,1
+P1015,28000,EN-ZH,VendorC,Technical,Rush,16,0
